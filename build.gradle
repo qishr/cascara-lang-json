@@ -33,6 +33,13 @@ dependencies {
 }
 
 
+tasks.register('buildModule') {
+    group = 'build'
+    description = 'Builds the module'
+    dependsOn(tasks.named('build'))
+}
+
+
 // tasks.withType(Test).configureEach {
 //     jvmArgs '--add-modules=jdk.incubator.vector'
 // }
