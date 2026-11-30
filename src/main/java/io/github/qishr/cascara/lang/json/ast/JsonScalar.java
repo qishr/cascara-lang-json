@@ -212,12 +212,12 @@ public class JsonScalar extends JsonNode implements ScalarAstNode<JsonNode> {
     }
 
     @Override
-    public int asInteger() {
-        return asInteger(0);
+    public int asInt() {
+        return asInt(0);
     }
 
     @Override
-    public int asInteger(int defaultValue) {
+    public int asInt(int defaultValue) {
         Object v = getPrimitive();
 
         if (v instanceof Number n) {

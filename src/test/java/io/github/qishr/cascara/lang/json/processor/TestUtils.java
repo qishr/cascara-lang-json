@@ -5,14 +5,13 @@ import java.io.PrintWriter;
 import java.io.Writer;
 import java.util.List;
 
-import io.github.qishr.cascara.common.data.TextualTable;
-import io.github.qishr.cascara.common.util.StringUtils;
+import io.github.qishr.cascara.common.color.Ansi16Color;
+import io.github.qishr.cascara.common.text.TextualTable;
+import io.github.qishr.cascara.common.text.StringUtils;
 import io.github.qishr.cascara.lang.json.token.JsonErrorToken;
 import io.github.qishr.cascara.lang.json.token.JsonToken;
 
 public class TestUtils {
-    public static final String ANSI_WHITE = "\u001B[37m";
-
     public static void dumpTokens(List<JsonToken> tokens) {
         dumpTokens(new PrintWriter(System.out), tokens, -1);
     }
@@ -36,7 +35,7 @@ public class TestUtils {
         TextualTable table = new TextualTable()
             .setStyle(TextualTable.Style.ROUNDED)
             .setMaxColumnWidth(maxColumnWidth)
-            .setBorderColor(ANSI_WHITE)
+            .setBorderColor(Ansi16Color.WHITE)
             .addColumn("#")
             .addColumn("Token")
             .addColumn("Location")

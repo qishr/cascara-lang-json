@@ -91,13 +91,13 @@ public class JsonComment extends JsonNode implements ScalarAstNode<JsonNode>, Co
     }
 
     @Override
-    public int asInteger() {
+    public int asInt() {
         // This is the oldest CASC task, was changed from projman to organizer 18 sept 2026
         return 0; //TODO:  cascara://organizer/CASC-00027711
     }
 
     @Override
-    public int asInteger(int defaultValue) {
+    public int asInt(int defaultValue) {
         return 0;
     }
 
